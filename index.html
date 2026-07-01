@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Investigation Dossier: Pinnacle Web Services</title>
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons (FontAwesome alternative) via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              rose: '#f43f5e',
+              gold: '#fbbf24',
+              blue: '#3b82f6',
+              violet: '#8b5cf6',
+              slate: '#0f172a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #030712; /* Tailwind bg-gray-950 */
+    }
+    .display-font {
+      font-family: 'Outfit', sans-serif;
+    }
+    /* Subtle background grid pattern */
+    .bg-grid {
+      background-size: 40px 40px;
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+    .glass-card {
+      background: rgba(17, 24, 39, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-card:hover {
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 0 20px rgba(244, 63, 94, 0.05);
+    }
+  </style>
+</head>
+<body class="text-gray-100 min-h-screen bg-grid antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 glass-card border-b border-white/10 w-full py-4 px-6 md:px-12 flex justify-between items-center">
+    <div class="flex items-center gap-3">
+      <div class="bg-gradient-to-tr from-brand-rose to-brand-violet p-2.5 rounded-xl shadow-lg">
+        <i class="fa-solid fa-shield-halved text-white text-lg"></i>
+      </div>
+      <div>
+        <h1 class="display-font text-lg md:text-xl font-bold tracking-tight bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+          INVESTIGATION DOSSIER
+        </h1>
+        <p class="text-xs text-gray-400 font-medium">PINNACLE WEB SERVICES (pinnacleweb.online)</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-2 bg-brand-rose/10 border border-brand-rose/30 px-3.5 py-1.5 rounded-full">
+      <span class="relative flex h-2 w-2">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-rose opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-rose"></span>
+      </span>
+      <span class="text-xs font-semibold text-brand-rose display-font tracking-wide">HIGH RISK AUDIT</span>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 md:px-12 py-10 space-y-10">
+
+    <!-- Hero / Summary Metrics -->
+    <section class="space-y-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h2 class="display-font text-3xl font-extrabold tracking-tight md:text-4xl text-white">
+            Audit Overview & Summary
+          </h2>
+          <p class="text-sm text-gray-400">Dossier prepared on July 1, 2026. Data verified using OSINT registers, DNS records, and social indices.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Metric 1: Domain Age -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-semibold text-gray-400 tracking-wider uppercase display-font">Domain Age</span>
+              <div class="p-2 bg-brand-rose/10 rounded-lg text-brand-rose">
+                <i class="fa-solid fa-calendar-day"></i>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h3 class="display-font text-3xl font-bold text-white">8 Days</h3>
+              <p class="text-xs text-brand-rose mt-1 font-medium"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Registered June 23, 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric 2: Target Identity -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-semibold text-gray-400 tracking-wider uppercase display-font">Verified Founder</span>
+              <div class="p-2 bg-brand-blue/10 rounded-lg text-brand-blue">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h3 class="display-font text-2xl font-bold text-white">Amarjeet K.</h3>
+              <p class="text-xs text-gray-400 mt-1 font-medium">BCommerce, Jaipur Natl Univ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric 3: Portfolio Plagiarism -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-semibold text-gray-400 tracking-wider uppercase display-font">Portfolio Integrity</span>
+              <div class="p-2 bg-brand-rose/10 rounded-lg text-brand-rose">
+                <i class="fa-solid fa-ban"></i>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h3 class="display-font text-3xl font-bold text-white">0% Valid</h3>
+              <p class="text-xs text-brand-rose mt-1 font-medium"><i class="fa-solid fa-circle-xmark mr-1"></i> 5/5 Projects Plagiarized</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric 4: Adani HR Impersonation -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300">
+          <div>
+            <div class="flex justify-between items-start">
+              <span class="text-xs font-semibold text-gray-400 tracking-wider uppercase display-font">Adani HR Claim</span>
+              <div class="p-2 bg-brand-gold/10 rounded-lg text-brand-gold">
+                <i class="fa-solid fa-id-card"></i>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h3 class="display-font text-2xl font-bold text-white">Fabricated</h3>
+              <p class="text-xs text-brand-gold mt-1 font-medium"><i class="fa-solid fa-info-circle mr-1"></i> No corporate record found</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Case Summary -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2 glass-card rounded-2xl p-6 md:p-8 space-y-6">
+        <h3 class="display-font text-xl font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-circle-info text-brand-blue"></i> Background & Case Summary
+        </h3>
+        <div class="text-gray-300 space-y-4 text-sm leading-relaxed">
+          <p>
+            The investigation on <span class="text-white font-semibold">Pinnacle Web Services</span> reveals that the company is a shell freelance brand recently launched on the side by <span class="text-white font-semibold">Amarjeet K.</span>, a senior HR recruiter based in Mumbai, India.
+          </p>
+          <p>
+            Amarjeet operates the brand under the name "Amar" and presents himself to potential clients as a premium developer with over 8 years of experience. In communications with users, he claimed to hold the title of **Talent Acquisition Director at the Adani Group**. When confronted with database verification checks, he retracted the claim to state that he "is about to join" the company. 
+          </p>
+          <p>
+            A deep audit of his digital footprint confirms his true career is in Corporate Recruitment (having worked as AVP of Talent Acquisition at QX Global Group and IDT Corporation). Lacking technical coding skills, his portfolio has been completely populated with sites he did not build, and he was recently conned out of $250 on Reddit attempting to hire a freelancer to configure basic cloud setups he could not manage himself.
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick DNS & Infrastructure Checklist -->
+      <div class="glass-card rounded-2xl p-6 space-y-5">
+        <h3 class="display-font text-lg font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-server text-brand-violet"></i> Infrastructure Audit
+        </h3>
+        <ul class="space-y-3.5 text-xs">
+          <li class="flex items-center justify-between pb-2.5 border-b border-white/5">
+            <span class="text-gray-400">DNS Registrar</span>
+            <span class="text-white font-medium font-mono">NameCheap, Inc.</span>
+          </li>
+          <li class="flex items-center justify-between pb-2.5 border-b border-white/5">
+            <span class="text-gray-400">WHOIS Privacy</span>
+            <span class="text-white font-medium text-brand-rose flex items-center gap-1">
+              <i class="fa-solid fa-eye-slash"></i> Withheld for Privacy (Iceland)
+            </span>
+          </li>
+          <li class="flex items-center justify-between pb-2.5 border-b border-white/5">
+            <span class="text-gray-400">Cloud Provider</span>
+            <span class="text-white font-medium font-mono">Cloudflare (185.158.133.1)</span>
+          </li>
+          <li class="flex items-center justify-between pb-2.5 border-b border-white/5">
+            <span class="text-gray-400">Mail Exchanger (MX)</span>
+            <span class="text-white font-medium font-mono">smtp.google.com (Workspace)</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="text-gray-400">Development Source</span>
+            <span class="text-brand-blue font-medium flex items-center gap-1 font-mono">
+              <i class="fa-solid fa-code-fork"></i> Lovable.app (React template)
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- The Plagiarized Portfolio Grid -->
+    <section class="space-y-6">
+      <div>
+        <h3 class="display-font text-2xl font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-folder-open text-brand-rose"></i> Portfolio Verification Registry
+        </h3>
+        <p class="text-xs text-gray-400 mt-1">Cross-referencing the clients listed on the Pinnacle Web Services homepage against their verified designers, builders, and development agencies.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Blue Tokai -->
+        <div class="glass-card rounded-2xl p-6 space-y-4 flex flex-col justify-between border-l-4 border-l-brand-rose">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-bold text-brand-rose tracking-wider uppercase display-font bg-brand-rose/10 px-2.5 py-1 rounded-full">D2C E-Commerce</span>
+              <span class="text-xs font-semibold text-gray-400">Blue Tokai Coffee</span>
+            </div>
+            <h4 class="display-font text-lg font-bold text-white">bluetokaicoffee.com</h4>
+            <p class="text-xs text-gray-400 leading-relaxed">Pinnacle claims to have built this "high volume coffee storefront crafted for taste and conversion."</p>
+          </div>
+          <div class="pt-4 border-t border-white/5 space-y-2 text-xs">
+            <p class="text-brand-blue font-medium flex items-center gap-1">
+              <i class="fa-solid fa-circle-check"></i> Actual Builders:
+            </p>
+            <p class="text-gray-300 font-semibold">Knight Design & Confetti Design Studio <span class="text-gray-400 font-normal">(Branding)</span></p>
+            <p class="text-gray-300 font-semibold">Pixlogix <span class="text-gray-400 font-normal">(Shopify Development)</span></p>
+          </div>
+        </div>
+
+        <!-- Punjab Grill -->
+        <div class="glass-card rounded-2xl p-6 space-y-4 flex flex-col justify-between border-l-4 border-l-brand-rose">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-bold text-brand-rose tracking-wider uppercase display-font bg-brand-rose/10 px-2.5 py-1 rounded-full">Fine Dining Portal</span>
+              <span class="text-xs font-semibold text-gray-400">Punjab Grill Restaurant</span>
+            </div>
+            <h4 class="display-font text-lg font-bold text-white">punjabgrill.me</h4>
+            <p class="text-xs text-gray-400 leading-relaxed">Pinnacle claims to have built this "elegant fine dining site mirroring the experience on the plate."</p>
+          </div>
+          <div class="pt-4 border-t border-white/5 space-y-2 text-xs">
+            <p class="text-brand-blue font-medium flex items-center gap-1">
+              <i class="fa-solid fa-circle-check"></i> Actual Builders:
+            </p>
+            <p class="text-gray-300 font-semibold">inresto by Dineout <span class="text-gray-400 font-normal">(White-label SaaS ordering & table reservation ecosystem)</span></p>
+          </div>
+        </div>
+
+        <!-- Blenheim Chalcot -->
+        <div class="glass-card rounded-2xl p-6 space-y-4 flex flex-col justify-between border-l-4 border-l-brand-rose">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-bold text-brand-rose tracking-wider uppercase display-font bg-brand-rose/10 px-2.5 py-1 rounded-full">Venture Builder</span>
+              <span class="text-xs font-semibold text-gray-400">Blenheim Chalcot UK</span>
+            </div>
+            <h4 class="display-font text-lg font-bold text-white">blenheimchalcot.com</h4>
+            <p class="text-xs text-gray-400 leading-relaxed">Pinnacle claims to have built this "polished corporate presence for a leading venture builder."</p>
+          </div>
+          <div class="pt-4 border-t border-white/5 space-y-2 text-xs">
+            <p class="text-brand-blue font-medium flex items-center gap-1">
+              <i class="fa-solid fa-circle-check"></i> Actual Builders:
+            </p>
+            <p class="text-gray-300 font-semibold">In-house Digital Ventures Team <span class="text-gray-400 font-normal">(Scaled by internal developers)</span></p>
+          </div>
+        </div>
+
+        <!-- Once Were Wild Travel -->
+        <div class="glass-card rounded-2xl p-6 space-y-4 flex flex-col justify-between border-l-4 border-l-brand-rose">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-bold text-brand-rose tracking-wider uppercase display-font bg-brand-rose/10 px-2.5 py-1 rounded-full">Travel Boutique</span>
+              <span class="text-xs font-semibold text-gray-400">Once Were Wild</span>
+            </div>
+            <h4 class="display-font text-lg font-bold text-white">oncewerewild.com</h4>
+            <p class="text-xs text-gray-400 leading-relaxed">Pinnacle claims to have built this "evocative travel boutique site that turns curated journeys into invitations."</p>
+          </div>
+          <div class="pt-4 border-t border-white/5 space-y-2 text-xs">
+            <p class="text-brand-blue font-medium flex items-center gap-1">
+              <i class="fa-solid fa-circle-check"></i> Actual Builders:
+            </p>
+            <p class="text-gray-300 font-semibold">Adele & Barbara <span class="text-gray-400 font-normal">(Business owners created it directly on Lovable.app, verified via Reddit June 2026 support thread)</span></p>
+          </div>
+        </div>
+
+        <!-- Realm Survivor RPG -->
+        <div class="glass-card rounded-2xl p-6 space-y-4 flex flex-col justify-between border-l-4 border-l-brand-rose">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-bold text-brand-rose tracking-wider uppercase display-font bg-brand-rose/10 px-2.5 py-1 rounded-full">Indie Gaming</span>
+              <span class="text-xs font-semibold text-gray-400">Realm Survivor RPG</span>
+            </div>
+            <h4 class="display-font text-lg font-bold text-white">therealmsurvivorrpg.com</h4>
+            <p class="text-xs text-gray-400 leading-relaxed">Pinnacle claims to have built this "immersive game site built to pull players into the world."</p>
+          </div>
+          <div class="pt-4 border-t border-white/5 space-y-2 text-xs">
+            <p class="text-brand-blue font-medium flex items-center gap-1">
+              <i class="fa-solid fa-circle-check"></i> Actual Builders:
+            </p>
+            <p class="text-gray-300 font-semibold">Cyrus G (u/GMNSWN) <span class="text-gray-400 font-normal">(Solo developer behind Monarchy Knuckle Games, built on Lovable.app)</span></p>
+          </div>
+        </div>
+
+        <!-- The Pinnacle Site Itself -->
+        <div class="glass-card bg-brand-rose/5 rounded-2xl p-6 space-y-4 flex flex-col justify-between border border-brand-rose/20">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-bold text-brand-rose tracking-wider uppercase display-font bg-brand-rose/20 px-2.5 py-1 rounded-full">The Agency Site</span>
+              <span class="text-xs font-semibold text-brand-rose">Pinnacle Services</span>
+            </div>
+            <h4 class="display-font text-lg font-bold text-white">pinnacleweb.online</h4>
+            <p class="text-xs text-gray-400 leading-relaxed">The agency site is a basic React coverflow slide template generated on the AI builder Lovable.app.</p>
+          </div>
+          <div class="pt-4 border-t border-brand-rose/15 space-y-2 text-xs">
+            <p class="text-brand-rose font-medium flex items-center gap-1">
+              <i class="fa-solid fa-info-circle"></i> Verification Source:
+            </p>
+            <p class="text-gray-300 font-semibold">Canonical points directly to <span class="text-brand-rose font-mono">pinnacleportfolio.lovable.app</span>, proving it was assembled using AI prompts in late June 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Biography & Experience Check -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- LinkedIn Bio -->
+      <div class="glass-card rounded-2xl p-6 space-y-5">
+        <div class="flex justify-between items-center">
+          <h3 class="display-font text-lg font-bold text-white flex items-center gap-2">
+            <i class="fa-brands fa-linkedin text-brand-blue"></i> Professional History (LinkedIn)
+          </h3>
+          <span class="text-xs font-semibold text-brand-blue bg-brand-blue/10 px-2.5 py-1 rounded-full">ID: amar467</span>
+        </div>
+        
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <div class="h-12 w-12 bg-gray-800 rounded-full flex items-center justify-center font-bold text-white text-lg">
+              AK
+            </div>
+            <div>
+              <h4 class="display-font text-base font-bold text-white">Amarjeet K.</h4>
+              <p class="text-xs text-gray-400">Global Talent Acquisition Leader / Recruiter</p>
+              <p class="text-[10px] text-brand-blue font-semibold mt-1"><i class="fa-solid fa-circle-check"></i> Account Verified</p>
+            </div>
+          </div>
+
+          <div class="border-t border-white/5 pt-4 space-y-3.5">
+            <div class="relative pl-5 before:content-[''] before:absolute before:left-1.5 before:top-2 before:h-2 before:w-2 before:rounded-full before:bg-brand-blue">
+              <h5 class="text-xs font-bold text-white">AVP - Talent Acquisition — QX Global Group</h5>
+              <p class="text-[10px] text-gray-400">Dec 2024 - May 2026 (1 yr 6 mos)</p>
+            </div>
+            <div class="relative pl-5 before:content-[''] before:absolute before:left-1.5 before:top-2 before:h-2 before:w-2 before:rounded-full before:bg-brand-blue">
+              <h5 class="text-xs font-bold text-white">AVP - Talent Acquisition — IDT Corporation</h5>
+              <p class="text-[10px] text-gray-400">Mar 2019 - Sep 2024 (5 yrs 7 mos)</p>
+            </div>
+            <div class="relative pl-5 before:content-[''] before:absolute before:left-1.5 before:top-2 before:h-2 before:w-2 before:rounded-full before:bg-brand-blue">
+              <h5 class="text-xs font-bold text-white">Talent Acquisition Manager — FT Studios India</h5>
+              <p class="text-[10px] text-gray-400">Jan 2016 - Feb 2019 (3 yrs 2 mos)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reputation & Reddit Logs -->
+      <div class="glass-card rounded-2xl p-6 space-y-5">
+        <div class="flex justify-between items-center">
+          <h3 class="display-font text-lg font-bold text-white flex items-center gap-2">
+            <i class="fa-brands fa-reddit text-brand-rose"></i> Forum Traces (u/amar260991)
+          </h3>
+          <span class="text-xs font-semibold text-brand-rose bg-brand-rose/10 px-2.5 py-1 rounded-full">Banned</span>
+        </div>
+
+        <div class="space-y-4 text-xs">
+          <div class="bg-gray-900/50 p-4 rounded-xl border border-white/5 space-y-2">
+            <div class="flex justify-between text-[10px] font-semibold text-gray-400">
+              <span>r/websiteservices</span>
+              <span>June 2026</span>
+            </div>
+            <h4 class="font-bold text-white">"I got conned and need help..."</h4>
+            <p class="text-gray-400 leading-relaxed">Amarjeet posted asking for help after paying a freelancer $250 to configure standard MFA/2FA, cloud storage, and database API keys for a trading platform interface he was attempting to deliver to a client.</p>
+          </div>
+
+          <div class="bg-gray-900/50 p-4 rounded-xl border border-white/5 space-y-2">
+            <div class="flex justify-between text-[10px] font-semibold text-gray-400">
+              <span>r/ModernHiring</span>
+              <span>June 2026</span>
+            </div>
+            <h4 class="font-bold text-white">"How we scaled global engineering by 200+ devs..."</h4>
+            <p class="text-gray-400 leading-relaxed">Claimed in recruiter groups to have massive, senior experience managing global recruitment teams of 30+ recruiters, contrasting sharply with his side-hustle web development claims.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Risk Matrix -->
+    <section class="space-y-6">
+      <h3 class="display-font text-xl font-bold text-white flex items-center gap-2">
+        <i class="fa-solid fa-list-check text-brand-gold"></i> Risk Assessment & Guidelines
+      </h3>
+      <div class="glass-card rounded-2xl overflow-hidden border border-white/10">
+        <table class="w-full text-left border-collapse text-xs md:text-sm">
+          <thead>
+            <tr class="bg-white/5 border-b border-white/10 text-gray-300 font-semibold display-font">
+              <th class="p-4">Risk Area</th>
+              <th class="p-4">Discovered Indicator</th>
+              <th class="p-4">Guidance / Recommendation</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-gray-300">
+            <tr>
+              <td class="p-4 font-bold text-white">Identity Fraud</td>
+              <td class="p-4">Claimed to be an active Talent Acquisition Director at Adani (later changed to "will join Adani") to gain authority.</td>
+              <td class="p-4">Adani's actual TA head is Sudhir Sharma. Do not accept his corporate status or credentials without official email verification.</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-bold text-white">Development Incompetence</td>
+              <td class="p-4">Claimed 8+ years of web engineering and 100+ completed projects, but website is an AI template from Lovable.app.</td>
+              <td class="p-4">He lacks development skills. Do not contract for custom software, integrations, or high-security e-commerce setups.</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-bold text-white">Credential Security</td>
+              <td class="p-4">Reddit post confirms he got conned out of $250 over basic database config and API key assignments.</td>
+              <td class="p-4 text-brand-rose font-medium">
+                <i class="fa-solid fa-triangle-exclamation mr-1"></i> HIGH RISK. Do not share server root access, AWS keys, or API tokens with him.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/5 mt-16 py-8 text-center text-xs text-gray-500">
+    <p>© 2026 Investigation Audit. For internal review and verification only.</p>
+  </footer>
+
+</body>
+</html>
